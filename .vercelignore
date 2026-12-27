@@ -3,3 +3,5 @@ config.js
 .env
 .env.*
 index-before-vercel.html
+
+tailwind.config.js
